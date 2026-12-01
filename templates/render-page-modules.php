@@ -77,6 +77,12 @@ while (have_rows('page_modules')) : the_row();
 
     case 'google_map':
       get_template_part('template-parts/flex/layout', 'google-map'); break;
+
+    case 'homepage_feed':
+      get_template_part('template-parts/flex/layout', 'homepage-feed'); break;
+    
+    case 'project_highlight' :
+      get_template_part ('template-parts/flex/layout', 'project_highlight'); break;
   }
 
   if (function_exists('section_close')) {
